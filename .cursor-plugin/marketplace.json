@@ -1,0 +1,16 @@
+{
+  "name": "scrapfly-skills",
+  "owner": {
+    "name": "Scrapfly"
+  },
+  "metadata": {
+    "description": "The Scrapfly skills for coding agents."
+  },
+  "plugins": [
+    {
+      "name": "scrapfly",
+      "source": "plugin",
+      "description": "Official Scrapfly plugin (MCP Server + Skills). Scrape any site with anti-bot bypass and JS rendering, capture screenshots, extract structured data with AI, crawl entire sites, and drive cloud browsers."
+    }
+  ]
+}

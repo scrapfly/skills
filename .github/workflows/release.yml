@@ -1,0 +1,26 @@
+name: Release
+
+# Attaches the plugin directory to a published release as its only asset.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  gemini:
+    name: Gemini extension archive
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5.1.0
+        with:
+          persist-credentials: false
+      - name: Pack the plugin directory
+        run: tar -czf scrapfly-skills.tar.gz -C plugin .
+      - name: Attach the archive to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" scrapfly-skills.tar.gz --repo "$GITHUB_REPOSITORY" --clobber

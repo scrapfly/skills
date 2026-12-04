@@ -34,12 +34,22 @@ npx skills add scrapfly/skills --list
 [`https://github.com/scrapfly/skills`](https://github.com/scrapfly/skills);
 the CLI clones it directly — no Scrapfly account or registry call required.
 
-Gemini CLI can also install the repo as an extension, which adds the hosted
-MCP server alongside the skills:
+Claude Code can install them as a plugin, which adds the hosted MCP server
+alongside the skills:
+
+```bash
+/plugin install scrapfly --marketplace scrapfly/skills
+```
+
+Gemini CLI can install the latest release as an extension, with the same MCP
+server:
 
 ```bash
 gemini extensions install https://github.com/scrapfly/skills
 ```
+
+The plugin is the `plugin/` directory of this repository, and its skills are
+in `plugin/skills/`.
 
 ## Skills
 
