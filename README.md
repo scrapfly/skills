@@ -80,7 +80,7 @@ For the other-language SDK skills, install the matching package:
 
 ```bash
 npm install scrapfly-sdk                     # scrapfly-sdk-typescript
-go get github.com/scrapfly/go-scrapfly       # scrapfly-sdk-go
+go get github.com/scrapfly/go-scrapfly/v2    # scrapfly-sdk-go
 cargo add scrapfly-sdk                       # scrapfly-sdk-rust
 export SCRAPFLY_API_KEY="scp-live-..."
 ```
